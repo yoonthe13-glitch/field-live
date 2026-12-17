@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>현지조사 LIVE</title>
+<meta name="theme-color" content="#14213d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="현지조사">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand"><span class="dot"></span><span class="brand-t">현지조사 LIVE</span></div>
+    <button id="refresh" class="icon-btn" aria-label="새로고침">↻</button>
+  </div>
+  <div class="hero">
+    <div class="hero-label">2027 오사카·교토 현지조사</div>
+    <div id="dday" class="hero-main">—</div>
+    <div id="dsub" class="hero-sub"></div>
+  </div>
+</header>
+
+<div id="status" class="status" role="status"></div>
+<main id="main">
+  <section id="tab-notice" class="tab active" aria-label="공지"></section>
+  <section id="tab-schedule" class="tab" aria-label="일정"></section>
+  <section id="tab-links" class="tab" aria-label="링크"></section>
+</main>
+
+
+<nav class="tabbar">
+  <button data-tab="notice" class="active"><span class="ti">📢</span><span>공지</span></button>
+  <button data-tab="schedule"><span class="ti">🗓️</span><span>일정</span></button>
+  <button data-tab="links"><span class="ti">🔗</span><span>링크</span></button>
+</nav>
+
+<div id="install" class="install" hidden>
+  <div id="install-text"></div>
+  <button id="install-close" aria-label="닫기">✕</button>
+</div>
+
+<script src="config.js"></script>
+<script src="fallback.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
